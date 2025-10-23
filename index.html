@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Fylo data storage component</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="container-fluid d-flex flex-column justify-content-end
+     vh-100 vw-100 " style="background-color: #0b122b;">
+     <div class="container-fluid d-flex justify-content-around w-75 h-25">
+        <div class="row col-3 rounded-top-5 rounded-start-2 rounded-bottom-2" style="background-color: #1e2c69 ;">
+          <div class="row pt-3">
+
+            <img src="./images/logo.svg" class=" col-8 h-50" alt="">
+          </div>
+          <div class="row d-flex justify-content-around w-75">
+            <div class="col-3 p-3 h-50 rounded-2 d-flex justify-content-center" style="background-color: #0b122b ;">
+              <img src="./images/icon-document.svg" alt="">
+            </div>
+            <div class="col-3 p-3 h-50 rounded-2 d-flex justify-content-center" style="background-color: #0b122b ;">
+              <img src="./images/icon-folder.svg" alt="">
+            </div>
+            <div class="col-3 p-3 h-50 rounded-2 d-flex justify-content-center" style="background-color: #0b122b ;">
+              <img src="./images/icon-upload.svg" class="h-100" alt="">
+            </div>
+          </div>
+
+          
+        </div>
+        <div class="row d-flex align-items-end h-100 col-6 ">
+          <div class="bg-white rounded-2 h-25 col-3 offset-9 d-flex align-items-center justify-content-center">
+          <h1 class="fw-bolder"> 185 <span class="fs-5" style="color: #b4b5b9 ;"> GB Left</span></h1>
+
+          </div>
+          <div class="rounded-4 h-75 d-flex flex-column justify-content-around" style="background-color: #1e2c69;">
+            <div class="row">
+
+              <p class="text-white fs-4">
+                You’ve used <span class="fw-bold"> 815 GB</span> of your storage
+              </p>
+            </div>
+            <div class="d-flex">
+              <div class="row rounded-pill w-75 border border-caution" style="padding: 12px; z-index: 2; margin-left: 40px; background: linear-gradient(to right, #ff9e95, #fa4c91)" > </div>
+              <div class="row rounded-pill w-50" style="padding: 15px; margin-right: 10px; z-index: 1; background-color: #0b122b;">  </div>
+            </div>
+
+            <div class="d-flex row">
+              <div class="col-2 offset-1 text-white fs-6 fw-bold"> 0 GB </div>
+              <div class="col-2 offset-6 text-white fs-6 fw-bold"> 1000 GB </div>
+            </div>
+          </div>
+        </div>
+      </div>
+     <img src="./images/bg-desktop.png" class="h-50" alt="">
+    </main>
+ 
+</body>
+</html>
